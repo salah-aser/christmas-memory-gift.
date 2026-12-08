@@ -28,4 +28,5 @@ document.querySelectorAll('[data-next]').forEach(b=>b.addEventListener('click',(
 document.getElementById('replay').addEventListener('click',()=>show(0));
 function snow(){document.querySelectorAll('.snow').forEach(layer=>{for(let i=0;i<34;i++){let f=document.createElement('i');f.className='flake';f.style.left=Math.random()*100+'%';f.style.animationDuration=(5+Math.random()*8)+'s';f.style.animationDelay=(-Math.random()*12)+'s';f.style.opacity=.35+Math.random()*.65;f.style.transform='scale('+(0.5+Math.random()*1.1)+')';layer.appendChild(f)}})}snow();
 </script>
+<script src="tree.js"></script>
 </body></html>
